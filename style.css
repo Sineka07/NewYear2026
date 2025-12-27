@@ -1,0 +1,68 @@
+.gradient-background{
+
+    background: linear-gradient(blue, rgb(19, 3, 3) ,purple ,rgba(111, 255, 0, 0.59));
+  background-size: 180% 180%;
+    font-family: Arial, sans-serif;
+}
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+#title {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+#celebrateMsg {
+    animation: pop 0.6s ease-in-out;
+    color: gold;
+}
+
+@keyframes pop {
+    0% {
+        transform: scale(0.5);
+        opacity: 0;
+    }
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+#cheerArea {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.confetti {
+    position: absolute;
+    font-size: 30px;
+    animation: fall 3.5s ease forwards;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(100vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+h1 {
+    margin-top: 40px !important;
+}
+
+
+
