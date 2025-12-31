@@ -1,16 +1,23 @@
+let music=false;
 function celebrate() {
+
+    const bgm = document.getElementById("bgm");
+    bgm.volume = 0.6;
+    music=true;
+    bgm.play();
+
     const msg = document.getElementById("celebrateMsg");
 
     msg.innerHTML = `
         <h2>🎉 Cheers! 🎉</h2>
-        <p>Happy New Year 2026 🥳</p>
+        <h6>Happy New Year 2026 🥳</h6>
         <p>Let’s celebrate with joy and positivity ✨</p>
     `;
 
     const area = document.getElementById("cheerArea");
     area.innerHTML = "";
 
-    const emojis = ["🎉", "😘", "💛", "🥳", "✨", "🎊", "💖", "🎉", "🥳", "✨", "🎊", "💖", "💕", "💝", "💖", "💗", "💓", "💕", "❤️‍🔥", "❤️", "🩷", "🧡", "💙", "🤍"];
+    const emojis = ["🎉", "✨","😘", "💛", "✨", "✨", "✨", "✨", "✨", "🥳", "✨", "🎊","💛","💛", "✨", "✨", "✨","💛","💛","💛", "💖", "🎉", "🥳","💛", "✨", "✨", "✨", "✨","💛","💛","💛", "✨", "🎊", "✨", "✨", "✨", "💖", "💕", "💝","💛","💛","💛", "✨", "✨", "✨","💛", "💖", "💗", "💓", "💕", "✨", "✨", "✨", "❤️‍🔥","💛","💛","💛", "❤️", "🩷", "🧡","💛", "✨", "✨", "✨", "✨","💛","💛", "💙", "🤍"];
 
     for (let i = 0; i < 60; i++) {
         const confetti = document.createElement("span");
